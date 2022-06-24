@@ -1,0 +1,9 @@
+Data is a resource that can be divided into static and dynamic forms.
+Static data, little change, once obtained, long-term benefits.
+Dynamic data, frequent changes, timely updates, period effective.
+It takes a long time for data to grow into a data asset.
+The Tossing out a brick to get a jade gem, a few simple data questions:
+How does data reflect value?
+How does data turn into assets?
+How is data security controlled?
+Welcome to discuss, share data related to the various issues
